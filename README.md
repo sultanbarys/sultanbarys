@@ -1,47 +1,99 @@
-<h1 align="center">Hi, I'm Sultanbarys</h1>
+ <h1 align="center">Sultanbarys</h1>
 <p align="center">
 Student exploring system security, privacy & Linux-based platforms
 </p>
 
+<p align="center">
+<img src="https://skillicons.dev/icons?i=linux,arch,python,bash,git,docker&theme=dark" />
+</p>
+
 ---
 
-## What I currently do
-- Build home labs to experiment with system isolation, encryption and privacy
-- Run and protect local LLM models (sandboxing, access control, resource isolation)
-- Explore OS-level security concepts inspired by GrapheneOS
-- Teach people how to install, flash and customize operating systems
-- Build small but real products while learning (SaaS, system tools)
+## Profile
+Student focused on understanding how operating systems, privacy mechanisms and isolation models work in practice.  
+I learn by building home labs, experimenting with system-level protections, and developing small but real products.
 
-## Areas of interest
-- Operating systems & low-level security
-- Privacy-focused system design
-- Linux hardening & customization
-- Secure software architecture
-- Applied cryptography (learning phase)
+Currently exploring how security principles can be applied to Linux systems and local AI workloads.
+
+---
+
+## What I Do
+- Build **home labs** to experiment with system isolation, encryption and privacy concepts  
+- Run **local LLM models** with focus on sandboxing, access control and resource isolation  
+- Research **OS-level security ideas** inspired by GrapheneOS and hardened Linux systems  
+- Teach people how to **install, flash and customize operating systems**  
+- Build **practical products** while learning (SaaS, system tooling)
+
+---
+
+## Areas of Interest
+- Operating systems & low-level system behavior  
+- Privacy-focused system and platform design  
+- Linux hardening, isolation and customization  
+- Secure software architecture (learning phase)  
+- Applied cryptography fundamentals
+
+---
 
 ## Skills & Tools
-**Operating Systems:** Linux (Arch, Ubuntu)  
-**Systems:** virtualization, sandboxing concepts, permissions, isolation  
-**Programming:** Python (basic), Bash (basic), Git  
-**Product:** SaaS architecture, auth flows, subscription logic  
-**Mindset:** learning by building, documentation-first
+**Operating Systems**  
+Linux (Arch, Ubuntu)
+
+**System Concepts**  
+Virtualization, isolation, permissions, sandboxing (learning & experimentation)
+
+**Programming & Scripting**  
+Python (basic), Bash (basic), Git
+
+**Product & Architecture**  
+SaaS structure, authentication flows, subscription & payment logic (concept-level)
+
+**Approach**  
+Learning by building • Documentation-first • Honest skill representation
+
+---
 
 ## Featured Projects
-- 🔐 **Local LLM Home Lab**  
-  Running LLMs locally with focus on isolation, access control and protection ideas
 
-- 🧠 **UniFit (SaaS)**  
-  Platform that matches students to universities using SAT, IELTS and extracurriculars  
-  Includes demo auth system and subscription/payment projection
+### 🔐 Local LLM Home Lab
+Experiments with running LLMs locally while exploring:
+- process isolation  
+- access control  
+- protection concepts for local AI workloads  
 
-- 🖥️ **OS Customization & Flashing Guides**  
-  Practical guides for installing and customizing Linux-based systems
+Focus: understanding limitations and risks, not claiming production security.
 
-## Learning
-- Cisco CCST (in progress)
-- Linux internals & system security basics
-- Cryptography fundamentals (self-study)
+---
 
-## Contacts
-- Email: evelinmiller89@gmail.com
-- Telegram: https://t.me/kotenchik667
+### 🧠 UniFit (SaaS)
+Student-oriented platform that matches universities based on:
+- SAT / IELTS scores  
+- extracurricular activities  
+
+Includes:
+- demo authentication system  
+- subscription & payment projection  
+- product-oriented architecture thinking  
+
+---
+
+### 🖥️ OS Customization & Flashing Guides
+Practical guides and notes on:
+- installing Linux-based systems  
+- flashing and configuring OS environments  
+- customization for performance and usability  
+
+Used for teaching and helping others get started.
+
+---
+
+## Learning & Education
+- Cisco CCST (in progress)  
+- Linux internals & system fundamentals  
+- Cryptography basics (self-study)
+
+---
+
+## Contact
+- 📧 Email: evelinmiller89@gmail.com  
+- 💬 Telegram: https://t.me/kotenchik667
